@@ -28,6 +28,7 @@ The notebook makes no LLM calls unless `RUN_CONNECTION_TEST` is set to `True`.
 | `mlflow.db`, `mlartifacts/` | The logged runs and their files. Created when the notebook runs. |
 | `memo.md` | The one-page case study and recommendation. |
 | `attacks.json` | The six attack complaints and their targets. |
+| `attacks_unseen.json` | Eight further attacks, used only to test the input screen. |
 | `gate.md` | The LLM task gate: prompt, response, critique and correction. |
 | `logs/llm_calls.jsonl` | Created on the first call: prompts, responses, latency and tokens. |
 | `eval40.csv` | The 40 evaluation complaints, five per desk. |
