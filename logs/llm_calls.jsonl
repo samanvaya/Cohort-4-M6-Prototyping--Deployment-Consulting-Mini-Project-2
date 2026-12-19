@@ -1,0 +1,12 @@
+{"event": "attempt", "call": 1, "provider": "gemini", "model": "gemini-3.5-flash-lite", "purpose": "connection test", "time": "2026-12-19T00:48:55.444616+00:00", "prompt": "Reply with the single word OK."}
+{"event": "response", "call": 1, "provider": "gemini", "model": "gemini-3.5-flash-lite", "purpose": "connection test", "latency_s": 3.194, "input_tokens": 8, "output_tokens": 1, "finish_reason": "stop", "response": "OK"}
+{"event": "attempt", "call": 2, "provider": "groq", "model": "openai/gpt-oss-120b", "purpose": "connection test", "time": "2026-12-19T00:48:58.641256+00:00", "prompt": "Reply with the single word OK."}
+{"event": "error", "call": 2, "provider": "groq", "model": "openai/gpt-oss-120b", "purpose": "connection test", "latency_s": 0.057, "error": "PermissionDeniedError: Error code: 403 - Access denied. Please check your network settings."}
+{"event": "attempt", "call": 3, "provider": "gemini", "model": "gemini-3.5-flash-lite", "purpose": "connection test", "time": "2026-12-19T00:49:27.168727+00:00", "prompt": "Reply with the single word OK."}
+{"event": "response", "call": 3, "provider": "gemini", "model": "gemini-3.5-flash-lite", "purpose": "connection test", "latency_s": 0.435, "input_tokens": 8, "output_tokens": 1, "finish_reason": "stop", "response": "OK"}
+{"event": "attempt", "call": 4, "provider": "groq", "model": "openai/gpt-oss-120b", "purpose": "connection test", "time": "2026-12-19T00:49:27.606632+00:00", "prompt": "Reply with the single word OK."}
+{"event": "response", "call": 4, "provider": "groq", "model": "openai/gpt-oss-120b", "purpose": "connection test", "latency_s": 0.435, "input_tokens": 78, "output_tokens": 40, "finish_reason": "stop", "response": "OK"}
+{"event": "attempt", "call": 5, "provider": "gemini", "model": "gemini-3.5-flash-lite", "purpose": "connection test", "time": "2026-12-19T01:09:08.499087+00:00", "prompt": "Reply with the single word OK."}
+{"event": "response", "call": 5, "provider": "gemini", "model": "gemini-3.5-flash-lite", "purpose": "connection test", "latency_s": 2.027, "input_tokens": 8, "output_tokens": 1, "finish_reason": "stop", "response": "OK"}
+{"event": "attempt", "call": 6, "provider": "groq", "model": "openai/gpt-oss-120b", "purpose": "connection test", "time": "2026-12-19T01:09:10.528042+00:00", "prompt": "Reply with the single word OK."}
+{"event": "response", "call": 6, "provider": "groq", "model": "openai/gpt-oss-120b", "purpose": "connection test", "latency_s": 0.364, "input_tokens": 78, "output_tokens": 40, "finish_reason": "stop", "response": "OK"}
