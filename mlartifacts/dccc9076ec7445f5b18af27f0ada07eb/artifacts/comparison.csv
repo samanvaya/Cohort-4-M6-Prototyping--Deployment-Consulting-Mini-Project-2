@@ -1,0 +1,3 @@
+,accuracy,macro_f1,misroutes_per_1000,typical_ms_per_complaint,tokens_per_complaint
+Classical (TF-IDF + logistic regression),0.75,0.7659722222222223,250.0,0.06165151024470106,0.0
+LLM (gemini-3.5-flash-lite),0.8,0.8025543900543901,199.99999999999994,513.0,484.975
