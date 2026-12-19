@@ -18,7 +18,7 @@ CALL_LOG = ROOT / "logs" / "llm_calls.jsonl"
 HARD_CAP = 150  # Tier A cap in the brief; retries and tests count too
 
 # Seconds between calls. Groq allows 10 requests and 8,000 tokens a minute on gpt-oss-120b.
-MIN_GAP_S = {"groq": 10}
+MIN_GAP_S = {"groq": 10, "gemini": 4}
 
 # All three providers accept the same OpenAI-style request.
 PROVIDERS = {
@@ -47,6 +47,18 @@ def calls_used(log=None):
         return 0
     with log.open(encoding="utf-8") as f:
         return sum(json.loads(line)["event"] == "attempt" for line in f if line.strip())
+
+
+def saved(provider, model, prompt, log=None):
+    """Return the logged response to this exact request, or None. Costs no call."""
+    log = Path(log or CALL_LOG)
+    if not log.exists():
+        return None
+    with log.open(encoding="utf-8") as f:
+        rows = [json.loads(line) for line in f if line.strip()]
+    asked = {r["call"] for r in rows if r["event"] == "attempt"
+             and (r["provider"], r["model"], r["prompt"]) == (provider, model, prompt)}
+    return next((r for r in rows if r["event"] == "response" and r["call"] in asked), None)
 
 
 def _pace(provider, log):
