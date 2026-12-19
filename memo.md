@@ -27,7 +27,7 @@ Halden sends each complaint to one of eight desks. A complaint at the wrong desk
 
 ## What I would deploy
 
-The **classical router**, with a person checking the complaints it is least sure about. I have not tested that cut-off yet. This router has the stronger evidence, answers in under a millisecond and keeps complaint text inside Halden. I would switch if the LLM made clearly fewer than **134 misroutes per 1,000** on at least 500 complaints at the real desk mix. Holding replies need a person's approval before sending.
+The **classical router**, with a person checking the least confident fifth. On late 2025 complaints, that means about 206 checks per 1,000 and cuts misroutes from 178 to 79, if staff always pick the right desk. Nearly half of those checks find a real mistake. This router has the stronger evidence, answers in under a millisecond and keeps complaint text inside Halden. I would switch if the LLM made clearly fewer than **134 misroutes per 1,000** on at least 500 complaints at the real desk mix. Holding replies need a person's approval before sending.
 
 ## Risks
 
