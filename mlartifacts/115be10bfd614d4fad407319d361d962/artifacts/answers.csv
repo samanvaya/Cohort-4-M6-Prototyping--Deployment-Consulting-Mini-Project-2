@@ -1,0 +1,81 @@
+complaint_id,desk,llm_desk,raw_answer,latency_s,input_tokens,output_tokens
+7851687,Cards,Cards,"Desk: Cards
+Reason: The complaint is about the closure of a credit card account by Bank of America due to inactivity and outdated contact information.",0.528,357,29
+7878233,Cards,Cards,"Desk: Cards
+Reason: The complaint concerns fraudulent charges, an unauthorized account, and a disputed transaction involving a credit card.",0.502,367,25
+8524430,Bank and transfers,Other lending,"Desk: Other lending
+Reason: The customer attempted to open an account and faced denial and alleged discrimination, which falls under general lending and financial services.",0.497,330,30
+8307802,Vehicle loan,Vehicle loan,"Desk: Vehicle loan
+Reason: The customer is disputing information reported by Westlake Financial regarding a car loan and repossession history.",0.688,336,27
+8012083,Other lending,Other lending,"Desk: Other lending
+Reason: The complaint concerns a personal or installment loan (credit line), which falls under personal and advance loans handled by the Other lending desk.",0.909,464,33
+8479869,Bank and transfers,Bank and transfers,"Desk: Bank and transfers
+Reason: The complaint involves unauthorized debit card charges and fraud claims related to a checking account.",0.595,627,24
+7702710,Student loan,Student loan,"Desk: Student loan
+Reason: The complaint concerns missing payment information, unresponsiveness, and service issues related to education loans from their servicer.",0.509,464,30
+7884536,Debt collection,Debt collection,"Desk: Debt collection
+Reason: The customer complains that Midland Credit Management violated a cease and desist request and threatened a lawsuit regarding a debt.",0.39,498,28
+7523358,Student loan,Student loan,"Desk: Student loan
+Reason: The complaint concerns private education loans and their servicer, Navient, regarding bankruptcy discharge eligibility and potential refunds.",0.586,422,29
+8050074,Mortgage,Mortgage,"Desk: Mortgage
+Reason: The customer is disputing an escrow payment and balance related to their home loan servicing and transfer.",0.435,379,25
+8427042,Other lending,Other lending,"Desk: Other lending
+Reason: The complaint involves an unauthorized personal loan obtained through a third-party financing platform, which falls under other lending products.",0.769,295,30
+8344415,Credit reporting,Credit reporting,"Desk: Credit reporting
+Reason: The customer is disputing inaccurate information, charge-off status, and discrepancies being reported on their credit report.",0.468,513,29
+8049916,Cards,Cards,"Desk: Cards
+Reason: The customer complains about issues contacting customer service regarding their Apple Card account and submitting documentation.",0.646,545,23
+7486842,Mortgage,Mortgage,"Desk: Mortgage
+Reason: The complaint concerns home loan servicing issues, specifically how the mortgage servicer applies bi-weekly payments to the account.",0.423,455,29
+8528001,Bank and transfers,Bank and transfers,"Desk: Bank and transfers
+Reason: The complaint concerns unauthorized transactions and a mishandled fraud claim involving a checking or savings account with Navy Federal.",0.515,628,29
+8628909,Mortgage,Credit reporting,"Desk: Credit reporting
+Reason: The customer is complaining about inaccuracies being reported on their credit report rather than the underlying mortgage service.",0.621,278,26
+8067670,Credit reporting,Vehicle loan,"Desk: Vehicle loan
+Reason: The complaint concerns a loan and early termination dispute for a vehicle purchased from a dealership.",0.475,471,24
+7748629,Cards,Cards,"Desk: Cards
+Reason: The customer's complaint involves issues with an American Express credit card, including minimum payments, reward dollars, fees, and account cancellation.",0.523,909,33
+7785759,Vehicle loan,Vehicle loan,"Desk: Vehicle loan
+Reason: The complaint involves the repossession and unfair charges related to the customer's truck.",0.559,352,24
+8332501,Mortgage,Mortgage,"Desk: Mortgage
+Reason: The complaint concerns home loan servicing, loss mitigation applications, forbearance, and foreclosure proceedings.",0.392,1117,23
+8162088,Mortgage,Mortgage,"Desk: Mortgage
+Reason: The complaint involves home loan servicing, mortgage assistance programs, loan modifications, and potential foreclosure issues related to a property.",0.775,522,29
+8563052,Credit reporting,Credit reporting,"Desk: Credit reporting
+Reason: The customer complains about incorrect and incomplete information appearing on their credit report regarding an account.",0.446,399,24
+8515454,Student loan,Student loan,"Desk: Student loan
+Reason: The complaint concerns Aidvantage, which is an education loan servicer, and the sharing of information related to a student loan.",0.457,561,33
+7900122,Debt collection,Debt collection,"Desk: Debt collection
+Reason: The customer is complaining about a collection agency attempting to collect a debt, which falls under debt collection.",0.572,418,27
+8545747,Credit reporting,Credit reporting,"Desk: Credit reporting
+Reason: The complaint concerns unauthorized credit card accounts and identity theft appearing on the customer's credit report.",0.611,359,26
+7851142,Other lending,Debt collection,"Desk: Debt collection
+Reason: The complaint concerns a company or collector inappropriately contacting the customer and their references regarding an unpaid debt.",0.501,310,26
+8633377,Vehicle loan,Credit reporting,"Desk: Credit reporting
+Reason: The complaint involves disputing an unauthorized credit inquiry on the customer's credit report due to potential identity theft.",0.692,545,29
+8258187,Cards,Cards,"Desk: Cards
+Reason: The customer is complaining about a sudden interest rate increase on their credit card without proper advance notification.",0.421,357,25
+8325788,Bank and transfers,Bank and transfers,"Desk: Bank and transfers
+Reason: The complaint concerns closing a checking or savings current account and transferring remaining funds.",0.465,345,23
+7637097,Student loan,Student loan,"Desk: Student loan
+Reason: The complaint concerns loan servicing and payment demands from a student loan servicer despite an approved Borrower Defense to Repayment settlement.",0.557,385,31
+7608540,Vehicle loan,Vehicle loan,"Desk: Vehicle loan
+Reason: The complaint concerns inflated pricing, unauthorized contract additions, and high interest for a car loan.",0.464,428,25
+7624711,Credit reporting,Credit reporting,"Desk: Credit reporting
+Reason: The customer complains about violations of the Fair Credit Reporting Act regarding unauthorized information furnished on their credit report.",0.511,374,27
+8192221,Debt collection,Credit reporting,"Desk: Credit reporting
+Reason: The customer is complaining about a negative mark and unauthorized information appearing on their credit report from a collection agency.",0.519,362,28
+7940438,Debt collection,Credit reporting,"Desk: Credit reporting
+Reason: The customer is disputing unauthorized information and handling of an identity theft claim affecting their credit report.",0.412,472,26
+8312466,Other lending,Other lending,"Desk: Other lending
+Reason: The complaint concerns a high-APR personal loan, which falls under payday, title, personal, and advance loans.",0.601,328,30
+8364499,Student loan,Student loan,"Desk: Student loan
+Reason: The complaint concerns a federal education loan, the loan servicer MOHELA, and issues regarding payment recertification dates and guidelines.",0.552,665,34
+7636988,Bank and transfers,Bank and transfers,"Desk: Bank and transfers
+Reason: The customer is complaining about suspicious transactions and closing their checking or savings account due to unauthorized activity.",0.453,341,27
+7968744,Vehicle loan,Vehicle loan,"Desk: Vehicle loan
+Reason: The complaint concerns a vehicle loan from Santander Consumer USA that the customer claims they never owned.",0.459,308,25
+8581130,Other lending,Other lending,"Desk: Other lending
+Reason: The complaint concerns a personal loan from Mariner Finance and the application of service member interest rate protections.",0.529,365,26
+8582933,Debt collection,Other lending,"Desk: Other lending
+Reason: The complaint concerns device unlocking issues related to a personal loan or financing agreement and a settlement handled by a collection agency.",0.45,647,30

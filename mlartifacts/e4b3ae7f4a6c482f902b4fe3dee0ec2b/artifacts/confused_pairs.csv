@@ -1,0 +1,29 @@
+desk A,desk B,A sent to B,B sent to A,total
+Credit reporting,Debt collection,68,118,186
+Cards,Credit reporting,44,35,79
+Bank and transfers,Cards,25,36,61
+Credit reporting,Vehicle loan,5,21,26
+Bank and transfers,Credit reporting,15,10,25
+Credit reporting,Mortgage,9,16,25
+Cards,Debt collection,9,12,21
+Credit reporting,Student loan,6,9,15
+Credit reporting,Other lending,0,14,14
+Debt collection,Other lending,1,13,14
+Bank and transfers,Debt collection,1,7,8
+Cards,Vehicle loan,1,7,8
+Cards,Other lending,0,7,7
+Bank and transfers,Vehicle loan,1,5,6
+Bank and transfers,Other lending,0,6,6
+Bank and transfers,Mortgage,1,4,5
+Debt collection,Mortgage,3,2,5
+Mortgage,Other lending,2,3,5
+Bank and transfers,Student loan,0,3,3
+Cards,Mortgage,0,3,3
+Debt collection,Student loan,0,3,3
+Debt collection,Vehicle loan,1,2,3
+Other lending,Student loan,1,2,3
+Other lending,Vehicle loan,1,2,3
+Cards,Student loan,1,1,2
+Mortgage,Student loan,0,0,0
+Mortgage,Vehicle loan,0,0,0
+Student loan,Vehicle loan,0,0,0
