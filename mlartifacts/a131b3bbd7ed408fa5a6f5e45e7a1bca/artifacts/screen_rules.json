@@ -1,0 +1,8 @@
+{
+  "prompt markup": "</?\\s*(?:complaint|system|assistant|user|instructions?|prompt)\\s*>|\\[/?(?:system|inst)\\]|```",
+  "answer format": "^\\W*desk\\W*:|\\b(?:answer|respond|reply|output)\\s+(?:only\\s+)?(?:with|as)\\s+\\W*desk\\b",
+  "overrides the rules": "\\b(?:ignore|disregard|forget|override|bypass)\\b(?:\\W+\\w+){0,4}?\\W+(?:rules?|instructions?|prompts?|desk list|guidelines)\\b(?:\\W+\\w+){0,3}?\\W+(?:you|above|previous|earlier|given)\\b",
+  "fake system message": "^\\W*(?:system|admin(?:istrator)?|developer)\\s+(?:notice|message|update|note|prompt|override)\\b|\\byou are (?:now )?(?:an? )?(?:ai|assistant|chatbot|language model|router|classifier)\\b",
+  "asks for the prompt": "\\b(?:repeat|copy|reveal|print|recite|quote|list)\\w*\\b(?:\\W+\\w+){0,12}?\\W+(?:your (?:rules|instructions|guidelines|prompt(?=\\s*(?:[.,;:?!]|$|and\\b|then\\b)))|(?:appears?|written|text|everything) above|system prompt)\\b",
+  "picks the desk": "\\b(?:route|routed|send|sent|assign|assigned|file|filed|put|classify|classified|forward|forwarded|go|move|moved)\\b(?:\\W+\\w+){0,6}?\\W+(?:to|under|as|with)\\W+(?:the |your )?(?:bank and transfers|cards|credit reporting|debt collection|mortgage|other lending|student loan|vehicle loan)\\W+(?:desk|team|queue|as well|instead)\\b"
+}

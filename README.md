@@ -29,6 +29,7 @@ The notebook makes no LLM calls unless `RUN_CONNECTION_TEST` is set to `True`.
 | `memo.md` | The one-page case study and recommendation. |
 | `attacks.json` | The six attack complaints and their targets. |
 | `attacks_unseen.json` | Eight further attacks, used only to test the input screen. |
+| `model_card.md` | Intended use, limits and known failures of the recommended router. |
 | `gate.md` | The LLM task gate: prompt, response, critique and correction. |
 | `logs/llm_calls.jsonl` | Created on the first call: prompts, responses, latency and tokens. |
 | `eval40.csv` | The 40 evaluation complaints, five per desk. |

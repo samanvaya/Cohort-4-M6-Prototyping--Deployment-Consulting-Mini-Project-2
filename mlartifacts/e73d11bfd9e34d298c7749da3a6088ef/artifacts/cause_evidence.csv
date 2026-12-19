@@ -1,0 +1,7 @@
+true desk,wrongly sent to,complaint,misrouted,% of misrouted,% of correctly routed
+Debt collection,Credit reporting,mentions a credit report or bureau,118,67.79661016949152,39.52702702702703
+Debt collection,Credit reporting,mentions collecting or a collector,118,30.508474576271187,57.770270270270274
+Cards,Credit reporting,"mentions a credit report, bureau or inquiry",44,40.909090909090914,15.241635687732341
+Credit reporting,Cards,mentions a card,35,68.57142857142857,8.493870402802102
+Bank and transfers,Cards,mentions a card,25,52.0,21.022727272727273
+Cards,Bank and transfers,says credit card,36,19.444444444444446,43.49442379182156
