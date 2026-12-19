@@ -26,6 +26,7 @@ The notebook makes no LLM calls unless `RUN_CONNECTION_TEST` is set to `True`.
 | `llm_client.py` | Calls the LLM providers and logs every attempt. |
 | `tracking.py` | Sets up MLflow so the logged runs still open after cloning. |
 | `mlflow.db`, `mlartifacts/` | The logged runs and their files. Created when the notebook runs. |
+| `memo.md` | The one-page case study and recommendation. |
 | `gate.md` | The LLM task gate: prompt, response, critique and correction. |
 | `logs/llm_calls.jsonl` | Created on the first call: prompts, responses, latency and tokens. |
 | `eval40.csv` | The 40 evaluation complaints, five per desk. |
